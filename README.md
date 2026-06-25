@@ -42,4 +42,4 @@ While the concept is exciting, there are some challenges to address:
 ## Acknowledgments
 * This project was inspired by and created for the "Building AI" course by Reaktor Innovations and the University of Helsinki.
 * Book metadata structures are inspired by the Open Library API community.
-* 
+  
